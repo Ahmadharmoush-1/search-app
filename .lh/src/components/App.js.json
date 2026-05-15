@@ -1,0 +1,50 @@
+{
+    "sourceFile": "src/components/App.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 8,
+            "patches": [
+                {
+                    "date": 1778882178417,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1778882215991,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-import\n\\ No newline at end of file\n+import  {use}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882221551,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,2 @@\n-import  {use}\n\\ No newline at end of file\n+import  {useState} from 'react';\r\n+import { highlightText } from '../utils/highlightText';\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882226799,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,3 @@\n import  {useState} from 'react';\r\n-import { highlightText } from '../utils/highlightText';\n\\ No newline at end of file\n+import { highlightText } from '../utils/highlightText';\r\n+import\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882234274,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,6 @@\n import  {useState} from 'react';\r\n import { highlightText } from '../utils/highlightText';\r\n-import\n\\ No newline at end of file\n+import ArticleItems from './ArticleItems';\r\n+\r\n+\r\n+export default function App() {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882242210,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,7 @@\n import  {useState} from 'react';\r\n import { highlightText } from '../utils/highlightText';\r\n import ArticleItems from './ArticleItems';\r\n+import SearchBar\r\n+impo from './SearchBar';\r\n \r\n-\r\n export default function App() {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882249715,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import  {useState} from 'react';\r\n import { highlightText } from '../utils/highlightText';\r\n import ArticleItems from './ArticleItems';\r\n import SearchBar\r\n-impo from './SearchBar';\r\n+import  \"./\" from './SearchBar';\r\n \r\n export default function App() {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882256441,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,7 +1,7 @@\n import  {useState} from 'react';\r\n import { highlightText } from '../utils/highlightText';\r\n import ArticleItems from './ArticleItems';\r\n import SearchBar\r\n-import  \"./sty\" from './SearchBar';\r\n+import  \"./styles.css\" from './SearchBar';\r\n \r\n export default function App() {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882289579,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,11 @@\n+import  {useState} from 'react';\r\n+import { highlightText } from '../utils/highlightText';\r\n+import ArticleItems from './ArticleItems';\r\n+import SearchBar from './SearchBar';\r\n+import  \"./styles.css\" ;\r\n+\r\n+export default function App() {\r\n+    const [query, setQuery] = useState('');\r\n+\r\n+ \r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1778882178417,
+            "name": "Commit-0",
+            "content": "import"
+        }
+    ]
+}

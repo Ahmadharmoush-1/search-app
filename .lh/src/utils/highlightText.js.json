@@ -1,0 +1,82 @@
+{
+    "sourceFile": "src/utils/highlightText.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 16,
+            "patches": [
+                {
+                    "date": 1778881796507,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1778881805027,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-export funct\n\\ No newline at end of file\n+export function highlightText(text, que) {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778881811486,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,1 @@\n+export function highlightText(text, query) {}\r\n"
+                },
+                {
+                    "date": 1778881818333,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,2 +1,3 @@\n-export function highlightText(text, query) {}\r\n-export function highlightText(text, que) {\n\\ No newline at end of file\n+export function highlightText(text, query) {\r\n+    if (!query) return text;\r\n+}\r\n"
+                },
+                {
+                    "date": 1778881826150,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,6 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n+\r\n+    const regex = new RegExp(`(${query})`, 'gi');\r\n+    c\r\n }\r\n"
+                },
+                {
+                    "date": 1778881832535,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    c\r\n+    return te\r\n }\r\n"
+                },
+                {
+                    "date": 1778881840013,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    return te\r\n+    return text.split\r\n }\r\n"
+                },
+                {
+                    "date": 1778881848407,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,11 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    return text.split\r\n+    return text.split(regex).map((part, index) => {\r\n+        if (part.toLowerCase() === query.toLowerCase()) {\r\n+            return <mark key={index}>{part}</mark>;\r\n+        }\r\n+        return part;\r\n+    }\r\n }\r\n"
+                },
+                {
+                    "date": 1778881887918,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,11 +1,11 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    return text.split(regex).map((part, index) => {\r\n+    return text.split(regex).map((part, index) => \r\n         if (part.toLowerCase() === query.toLowerCase()) {\r\n             return <mark key={index}>{part}</mark>;\r\n         }\r\n         return part;\r\n-    }\r\n+    });\r\n }\r\n"
+                },
+                {
+                    "date": 1778881896627,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n     return text.split(regex).map((part, index) => \r\n-        if (part.toLowerCase() === query.toLowerCase()) {\r\n+        part.toLowerCase() === query.toLowerCase()) {\r\n             return <mark key={index}>{part}</mark>;\r\n         }\r\n         return part;\r\n     });\r\n"
+                },
+                {
+                    "date": 1778881907265,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n     return text.split(regex).map((part, index) => \r\n-        part.toLowerCase() === query.toLowerCase()) {\r\n+        part.toLowerCase() === query.toLowerCase()){\r\n             return <mark key={index}>{part}</mark>;\r\n         }\r\n         return part;\r\n     });\r\n"
+                },
+                {
+                    "date": 1778881915298,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n     return text.split(regex).map((part, index) => \r\n-        part.toLowerCase() === query.toLowerCase()){\r\n+        part.toLowerCase() === query.toLowerCase(){\r\n             return <mark key={index}>{part}</mark>;\r\n         }\r\n         return part;\r\n     });\r\n"
+                },
+                {
+                    "date": 1778881921502,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,11 @@\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n     return text.split(regex).map((part, index) => \r\n-        part.toLowerCase() === query.toLowerCase(){\r\n+        part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n+    );\r\n+}\r\n             return <mark key={index}>{part}</mark>;\r\n         }\r\n         return part;\r\n     });\r\n"
+                },
+                {
+                    "date": 1778881926952,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,9 @@\n+export function highlightText(text, query) {\r\n+    if (!query) return text;\r\n+\r\n+    const regex = new RegExp(`(${query})`, 'gi');\r\n+    return text.split(regex).map((part, index) => \r\n+        part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n+    );\r\n+}\r\n+  \r\n"
+                },
+                {
+                    "date": 1778881942811,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,17 +6,4 @@\n         part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n     );\r\n }\r\n   \r\n-export function highlightText(text, query) {\r\n-    if (!query) return text;\r\n-\r\n-    const regex = new RegExp(`(${query})`, 'gi');\r\n-    return text.split(regex).map((part, index) => \r\n-        part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n-    );\r\n-}\r\n-            return <mark key={index}>{part}</mark>;\r\n-        }\r\n-        return part;\r\n-    });\r\n-}\r\n"
+                },
+                {
+                    "date": 1778881950730,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    return text.split(regex).map((part, index) => \r\n-        part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n+    return text.split(regex).map((part, i) => \r\n+        part.toLowerCase() === query.toLowerCase() ? <mark key={i}>{part}</mark> : part\r\n     );\r\n }\r\n   \r\n"
+                },
+                {
+                    "date": 1778881964699,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,9 +1,9 @@\n export function highlightText(text, query) {\r\n     if (!query) return text;\r\n \r\n     const regex = new RegExp(`(${query})`, 'gi');\r\n-    return text.split(regex).map((part, i) => \r\n-        part.toLowerCase() === query.toLowerCase() ? <mark key={i}>{part}</mark> : part\r\n+    return text.split(regex).map((part, index) => \r\n+        part.toLowerCase() === query.toLowerCase() ? <mark key={index}>{part}</mark> : part\r\n     );\r\n }\r\n   \r\n"
+                }
+            ],
+            "date": 1778881796507,
+            "name": "Commit-0",
+            "content": "export funct"
+        }
+    ]
+}

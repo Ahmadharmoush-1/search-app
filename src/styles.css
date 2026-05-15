@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f0f0;
+    margin: 0%; 
+}
+.container{
+    max-width: 800px;
+    margin:auto;
+    padding: 20px;
+}
+.search-box  input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.card {
+    background: #fff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+mark {
+    background: yellow;
+    padding: 0;
+}

@@ -1,0 +1,34 @@
+{
+    "sourceFile": "src/components/ArticleList.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 4,
+            "patches": [
+                {
+                    "date": 1778882070836,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1778882076870,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-import\n\\ No newline at end of file\n+import  Article from './Article';\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882084221,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-import  Article from './Article';\n\\ No newline at end of file\n+import  Article from './Article';\r\n+\r\n+export default function ArticleList({ articles, query }) {\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882107270,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,10 +2,8 @@\n \r\n export default function ArticleList({ articles, query }) {\r\n     return (\r\n         <div className=\"article-list\">\r\n-            {articles.map((article) => (\r\n-                <Article key={article.Id} article={article} query={query} />\r\n-            ))}\r\n+            \r\n         </div>\r\n     );\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882131487,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,10 @@\n+import  Article from './Article';\r\n+\r\n+export default function ArticleList({ articles, search}) {\r\n+    return (\r\n+        <div className=\"article-list\">\r\n+            {articles}\r\n+            \r\n+        </div>\r\n+    );\r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1778882070836,
+            "name": "Commit-0",
+            "content": "import"
+        }
+    ]
+}

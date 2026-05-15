@@ -1,0 +1,62 @@
+{
+    "sourceFile": "src/style.css",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 11,
+            "patches": [
+                {
+                    "date": 1778882536010,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1778882544288,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -0,0 +1,3 @@\n+body{\r\n+    font-family: Arial, Helvetica, sans-serif;\r\n+}\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882551475,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,4 @@\n body{\r\n     font-family: Arial, Helvetica, sans-serif;\r\n-}\n-body{\r\n-    fon\r\n+    background: #f0f0f0;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882560919,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,4 +1,5 @@\n body{\r\n     font-family: Arial, Helvetica, sans-serif;\r\n     background: #f0f0f0;\r\n+    margin: 0%; \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882569106,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,5 +1,8 @@\n body{\r\n     font-family: Arial, Helvetica, sans-serif;\r\n     background: #f0f0f0;\r\n     margin: 0%; \r\n+}\r\n+.container{\r\n+    max-width: ;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882575971,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,6 +3,6 @@\n     background: #f0f0f0;\r\n     margin: 0%; \r\n }\r\n .container{\r\n-    max-width: ;\r\n+    max-width: 800px;;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882581447,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -3,6 +3,7 @@\n     background: #f0f0f0;\r\n     margin: 0%; \r\n }\r\n .container{\r\n-    max-width: 800px;;\r\n+    max-width: 800px;\r\n+    margin:auto;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882588323,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -5,5 +5,6 @@\n }\r\n .container{\r\n     max-width: 800px;\r\n     margin:auto;\r\n+    padding: 20px;\r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882597316,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -6,5 +6,8 @@\n .container{\r\n     max-width: 800px;\r\n     margin:auto;\r\n     padding: 20px;\r\n+}\r\n+.search-box  input {\r\n+    \r\n }\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882604242,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,6 +8,11 @@\n     margin:auto;\r\n     padding: 20px;\r\n }\r\n .search-box  input {\r\n-    \r\n-}\n\\ No newline at end of file\n+    width: 100%;\r\n+    padding: 10px;\r\n+    font-size: 16px;\r\n+    border: 1px solid #ccc;\r\n+    border-radius: 4px;\r\n+}\r\n+.card\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882613238,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -14,5 +14,12 @@\n     font-size: 16px;\r\n     border: 1px solid #ccc;\r\n     border-radius: 4px;\r\n }\r\n-.card\n\\ No newline at end of file\n+.card {\r\n+    background: #fff;\r\n+    padding: 15px;\r\n+    margin: 10px 0;\r\n+    border-radius: 4px;\r\n+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);\r\n+}\r\n+mark\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882619634,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -21,5 +21,8 @@\n     margin: 10px 0;\r\n     border-radius: 4px;\r\n     box-shadow: 0 2px 5px rgba(0,0,0,0.1);\r\n }\r\n-mark\n\\ No newline at end of file\n+mark {\r\n+    background: yellow;\r\n+    padding: 0;\r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1778882536010,
+            "name": "Commit-0",
+            "content": "body{\r\n    fon\r\n}"
+        }
+    ]
+}

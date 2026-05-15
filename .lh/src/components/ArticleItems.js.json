@@ -1,0 +1,30 @@
+{
+    "sourceFile": "src/components/ArticleItems.js",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 3,
+            "patches": [
+                {
+                    "date": 1778882028548,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1778882034015,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,1 @@\n-import\n\\ No newline at end of file\n+import { highlightText } from \"../utils/highlightText\";\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882045668,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,1 +1,3 @@\n-import { highlightText } from \"../utils/highlightText\";\n\\ No newline at end of file\n+import { highlightText } from \"../utils/highlightText\";\r\n+\r\n+export default\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1778882054023,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,3 +1,14 @@\n import { highlightText } from \"../utils/highlightText\";\r\n \r\n-export default\n\\ No newline at end of file\n+export default function ArticleItems({ articles, query }) {\r\n+    return (\r\n+        <div className=\"article-items\">\r\n+            {articles.map((article) => (\r\n+                <div key={article.Id} className=\"article-item\">\r\n+                    <h2>{highlightText(article.title, query)}</h2>\r\n+                    <p>{highlightText(article.content, query)}</p>\r\n+                </div>\r\n+            ))}\r\n+        </div>\r\n+    );\r\n+}\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1778882028548,
+            "name": "Commit-0",
+            "content": "import"
+        }
+    ]
+}
